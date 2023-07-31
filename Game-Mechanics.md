@@ -1,0 +1,1 @@
+This is an option for where we might put details about game mechanics to reference back to while developing.
