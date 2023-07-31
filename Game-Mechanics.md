@@ -2,7 +2,7 @@ This is an option for where we might put details about game mechanics to referen
 
 Warning: take everything written here with a grain of salt, some ideas might seem ridiculous or impossible to implement, in that case I’ll scale the ideas down at a later point, working backwards from a grand ideal.
 
-Sure, let me help you refine this. Here's how it might look:
+Courtesy of ChatGPT :-)
 
 ---
 
