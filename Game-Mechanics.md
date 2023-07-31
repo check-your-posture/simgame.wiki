@@ -2,95 +2,79 @@ This is an option for where we might put details about game mechanics to referen
 
 Warning: take everything written here with a grain of salt, some ideas might seem ridiculous or impossible to implement, in that case I’ll scale the ideas down at a later point, working backwards from a grand ideal.
 
-proximity based grouping + zeitgeist effects
+Sure, let me help you refine this. Here's how it might look:
 
-Peoples
-* have an origin point
-* start with nearly 100% congruent genetics
-* is a "group" of individuals
+---
 
-Groups
-* can form naturally based on alignment
-* have group goals, as opposed to individual goals
-* group goals can conflict or align with individual goals
-* group goals are decided by governers
-* governers can be an individual or group
+# Game Mechanics Reference 
 
-Sensors
-* each group and each individual has them
-* is the ability to perceive "events"
-* this is important because information acquired from sensors must be transmitted, assuming an individual was not there to sense the event themselves (in short, there's a fog of war and memory mechanic)
+Keep in mind that these details are subject to change as we refine our development process. Some of the concepts may seem challenging to implement and may be revised or scaled down in the future.
 
-Events
-* anything that 'happens' so to speak
-* example:
-*          	group forming
-*          	group disbanding
-*          	individual dying
-*          	individual being birthed
-*          	violence
-*          	discovery of resources
-*          	decision making (group or individual)
-*          	Etc
+## Proximity-Based Grouping and Zeitgeist Effects
 
-Priorities
-* each group/individual has them
-* when one priority ranks higher, said group/individual will 'prioritize' it
-* consists of needs and wants
-* ranking is based on 'emergency', and 'desire', emergency pertaining to survival
-* ie, if a group recognizes a growing threat, it will prioritize it over things like comfort, because threat to one's survival has higher 'emergency' than say getting 8 hours of sleep a night
+**People**
+- Originate from a specific point.
+- Begin with nearly identical genetics.
+- Form a "group" of individuals.
 
-the survival foundation
-* survival = survivability score - comfort
-* comfort = priority fulfillment levels
-* priority fulfillment levels = priority level x fulfillment x time fulfilled or unfulfilled
-* priority is based on 'emergency' and 'desire'
-* high base 'desire' lowers 'emergency' multiplier (greediness/impulsivity)
+**Groups**
+- Form naturally based on alignment.
+- Have group goals, distinct from individual goals.
+- Group goals may conflict or align with individual goals.
+- Group goals are set by governors, who can be an individual or a group.
 
-the grouping rule
-* in general, grouping increases survivability
-* grouping is way easier with genetically compatible individuals (ie closely related)
+**Sensors**
+- Every group and individual possesses them.
+- Allow perception of "events".
+- Information acquired from sensors must be transmitted if an individual was not present to sense the event themselves.
 
+## Key Concepts
 
-basic test - random amount of resources, random guys, within sight, do something like 'interact', if perceived threat level is high enough, will 'attack', otherwise 'mostly ignore', after x amount of interactions, gain ability to group which raises survivability score, once grouped, random color is assigned to said group, groups also have perceived threat levels etc, but cannot communicate these ideas to other parts of the group unless they are within sight. perceived threat is determined by scarcity level, ie if resources are thin within sight, perceived threat increases. if hungry, infighting may start, and degrouping may happen.
+**Events**
+- These are occurrences such as:
+  - Group formation
+  - Group disbanding
+  - Individual death
+  - Individual birth
+  - Acts of violence
+  - Discovery of resources
+  - Decision-making (group or individual)
 
-class for units
-class for groups
-class for resources/obstacles
+**Priorities**
+- Each group or individual possesses them.
+- When a priority ranks higher, it will be given precedence.
+- Comprised of needs and wants, ranked based on urgency and desire.
+- If a threat to survival is recognized, it takes precedence over comfort.
 
-units have
-* coordinates
-* sight range
-* color/group color (to help user visually identify groups)
-* movement speed
-* 	Varies on general build/age
-* survivability score (steers the unit alongside comfort¹, if score reaches 0, dies)
-* comfort (steers the unit alongside survivability score)
-* perceived threat (by others)
-* hunger (which factors into survivability score)
-* states
-* 	Coordinate related states
-* 	Sense related states
-* 	Survivability related states
-* 	Comfort related states
-* 	Multiple states can be active/true simultaneously
-* interact function
-* 	Changing states of objects, ex. campfire lit vs unlit
-* group function
-* 	Joining/leaving groups of other units
-* attack function
-* 	Check if target is within attack radius, if so then attempt attack (small chance  to whiff?), if not, chase
-* 	If attack is successful, lower targets health (?), cooldown
-* perceive threat function
-* carry capacity
-* age
-* 	Changes capabilities to a certain degree, for instance ages 0-3 can’t attack
-* general build
-* 	Stocky/fat/skinny etc.
+**Survival Foundation**
+- Survival = Survivability score - Comfort
+- Comfort = Priority fulfillment levels
+- Priority fulfillment levels = Priority level x Fulfillment x Time fulfilled or unfulfilled
+- High base desire reduces urgency multiplier.
 
-objects have
-* coordinates
-* size
-* weight(?)
-* impassibility
-*     Can units move over it? Ex. objects with > x size = impassable
+**The Grouping Rule**
+- Grouping generally enhances survivability.
+- Easier with genetically compatible (closely related) individuals.
+
+## Simulation
+
+Test with random resources, random units, and interactions. Gain ability to form groups which enhances survivability. Groups are identified by random colors. Threat perception is determined by scarcity level. Hunger and scarcity can lead to infighting and group dispersion.
+
+## Class Definitions
+
+**Units**
+- Have coordinates, sight range, color/group color, movement speed.
+- Survivability score and comfort level guide the unit.
+- Perceived threat, hunger, and various states affect the unit.
+- Capabilities include interaction, grouping, and attacking.
+
+**Groups**
+- Defined by a class.
+
+**Resources/Obstacles**
+- Defined by a class.
+- Have coordinates, size, weight, and impassibility.
+
+---
+
+This should make your document more readable and succinct. Is there anything else you'd like me to help with?
