@@ -83,15 +83,9 @@ units have
  -general build
 	Stocky/fat/skinny etc.
 
-Objects have
+objects have
  -coordinates
  -size
  -weight(?)
  -impassibility
-	Can units move over it? Ex. objects with > x size = impassable
- -
-
-
-
-Footnotes
-1. 
+     -Can units move over it? Ex. objects with > x size = impassable
